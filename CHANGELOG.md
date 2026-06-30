@@ -3,6 +3,24 @@
 All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog style, and this project follows semantic versioning.
+
+## [0.3.0] - 2026-06-30
+
+### Added
+
+- Added `ServiceStatusScanner` module.
+- Added Windows Firewall service status detection.
+- Added Windows Update service status detection.
+- Added Windows Defender service status detection.
+- Added Windows Event Log service status detection.
+- Added service status query through Windows Service Control Manager API.
+
+### Changed
+
+- Updated application version to `0.3.0`.
+- Updated README feature list and example output.
+- Updated CMake configuration to link `Advapi32`.
+
 ## [0.2.0] - 2026-06-30
 
 ### Added
