@@ -3,6 +3,25 @@
 All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog style, and this project follows semantic versioning.
+
+## [0.7.0] - 2026-06-30
+
+### Added
+
+- Added `ReportGenerator` module.
+- Added TXT security report generation.
+- Added report directory creation.
+- Added system information section in generated report.
+- Added service status section in generated report.
+- Added file system baseline section in generated report.
+- Added registry baseline section in generated report.
+- Added risk evaluation section in generated report.
+
+### Changed
+
+- Updated application version to `0.7.0`.
+- Updated README feature list and example output.
+
 ## [0.6.0] - 2026-06-30
 
 ### Added

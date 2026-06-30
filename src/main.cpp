@@ -5,6 +5,7 @@
 #include "RegistryStartupScanner.h"
 #include "FileSystemScanner.h"
 #include "RiskScoringEngine.h"
+#include "ReportGenerator.h"
 
 int main()
 {
@@ -13,7 +14,7 @@ int main()
     std::cout << "========================================" << std::endl;
     std::cout << std::endl;
 
-    std::cout << "[INFO] Version: 0.6.0" << std::endl;
+    std::cout << "[INFO] Version: 0.7.0" << std::endl;
     std::cout << "[INFO] Starting security baseline scan..." << std::endl;
     std::cout << std::endl;
 
@@ -39,6 +40,11 @@ int main()
 
     RiskScoringEngine riskScoringEngine;
     riskScoringEngine.evaluate();
+
+    std::cout << std::endl;
+
+    ReportGenerator reportGenerator;
+    reportGenerator.generateTxtReport();
 
     std::cout << std::endl;
     std::cout << "[INFO] Scan completed." << std::endl;

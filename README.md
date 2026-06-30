@@ -21,7 +21,7 @@ The project focuses on checking common Windows security baseline items, generati
 - [x] Hosts file existence check
 - [x] Temp directory check
 - [x] Security risk scoring
-- [ ] Security scan report generation
+- [x] TXT security report generation
 - [ ] HTML report export
 
 ## Tech Stack
@@ -63,7 +63,7 @@ Windows-Security-Baseline-Scanner
 - [x] Add registry startup item scanner
 - [x] Add file system baseline scanner
 - [x] Add security risk scoring system
-- [ ] Add TXT report export
+- [x] Add TXT report export
 - [ ] Add HTML report export
 - [ ] Add screenshots and usage documentation
 - [ ] Publish first GitHub release
@@ -101,7 +101,7 @@ This project is developed with Visual Studio 2022 and CMake.
  Windows Security Baseline Scanner
 ========================================
 
-[INFO] Version: 0.4.0
+[INFO] Version: 0.7.0
 [INFO] Starting security baseline scan...
 
 [SYSTEM] Computer Name: DESKTOP-XXXX
@@ -135,6 +135,7 @@ This project is developed with Visual Studio 2022 and CMake.
 [RISK] PASS - HKCU startup registry key is accessible (+10/10)
 [RISK] Overall Score: 100/100
 [RISK] Security Level: Good
+[REPORT] TXT report generated: reports\security_report.txt
 
 [INFO] Scan completed.
 ```
@@ -148,3 +149,12 @@ It does not perform exploitation, privilege escalation, password cracking, or un
 ## License
 
 This project is licensed under the Apache License 2.0.
+
+## Screenshots
+
+Screenshots will be added after the first stable release.
+
+## Documentation
+
+- [Usage Guide](docs/USAGE.md)
+- [Report Example](docs/REPORT_EXAMPLE.md)
