@@ -8,17 +8,18 @@ The project focuses on checking common Windows security baseline items, generati
 
 ## Features
 
-* System information detection
-* Current user and computer name detection
-* Windows Firewall service status check
-* Windows Update service status check
-* Windows Event Log directory check
-* Registry startup item inspection
-* Security scan report generation
-* Real-time console output
-* Planned support for HTML report export
-* Planned support for risk scoring
-
+- [x] System information detection
+- [x] Current user and computer name detection
+- [x] Windows directory and system directory detection
+- [x] Processor architecture detection
+- [ ] Windows Firewall service status check
+- [ ] Windows Update service status check
+- [ ] Windows Event Log directory check
+- [ ] Registry startup item inspection
+- [ ] Security scan report generation
+- [ ] Real-time console output
+- [ ] HTML report export
+- [ ] Risk scoring
 ## Tech Stack
 
 * C++17
@@ -53,7 +54,7 @@ Windows-Security-Baseline-Scanner
 - [x] Initialize project structure
 - [x] Add basic CMake build configuration
 - [x] Add local CMake preset template
-- [ ] Add system information scanner
+- [x] Add system information scanner
 - [ ] Add Windows service status scanner
 - [ ] Add registry startup item scanner
 - [ ] Add event log summary scanner
@@ -94,8 +95,16 @@ This project is developed with Visual Studio 2022 and CMake.
  Windows Security Baseline Scanner
 ========================================
 
-[INFO] Project initialized successfully.
-[INFO] Version: 0.1.0
+[INFO] Version: 0.2.0
+[INFO] Starting system information scan...
+
+[SYSTEM] Computer Name: DESKTOP-XXXX
+[SYSTEM] Current User: User
+[SYSTEM] Windows Directory: C:\WINDOWS
+[SYSTEM] System Directory: C:\WINDOWS\system32
+[SYSTEM] Processor Architecture: x64
+
+[INFO] Scan completed.
 ```
 
 ## Disclaimer

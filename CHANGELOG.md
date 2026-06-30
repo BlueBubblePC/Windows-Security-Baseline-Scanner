@@ -3,6 +3,21 @@
 All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog style, and this project follows semantic versioning.
+## [0.2.0] - 2026-06-30
+
+### Added
+
+- Added `SystemInfoScanner` module.
+- Added computer name detection.
+- Added current user detection.
+- Added Windows directory detection.
+- Added system directory detection.
+- Added processor architecture detection.
+
+### Changed
+
+- Updated application version to `0.2.0`.
+- Updated README feature list and example output.
 
 ## [0.1.0] - 2026-06-30
 
