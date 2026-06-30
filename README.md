@@ -16,8 +16,8 @@ The project focuses on checking common Windows security baseline items, generati
 - [x] Windows Update service status check
 - [x] Windows Defender service status check
 - [x] Windows Event Log service status check
+- [x] Registry startup item inspection
 - [ ] Windows Event Log directory check
-- [ ] Registry startup item inspection
 - [ ] Security scan report generation
 - [ ] Real-time console output
 - [ ] HTML report export
@@ -59,7 +59,7 @@ Windows-Security-Baseline-Scanner
 - [x] Add local CMake preset template
 - [x] Add system information scanner
 - [x] Add Windows service status scanner
-- [ ] Add registry startup item scanner
+- [x] Add registry startup item scanner
 - [ ] Add event log summary scanner
 - [ ] Add security risk scoring system
 - [ ] Add TXT report export
@@ -68,6 +68,7 @@ Windows-Security-Baseline-Scanner
 - [ ] Publish first GitHub release
 
 ## Getting Started
+
 
 ### Requirements
 
@@ -99,7 +100,7 @@ This project is developed with Visual Studio 2022 and CMake.
  Windows Security Baseline Scanner
 ========================================
 
-[INFO] Version: 0.3.0
+[INFO] Version: 0.4.0
 [INFO] Starting security baseline scan...
 
 [SYSTEM] Computer Name: DESKTOP-XXXX
@@ -112,6 +113,11 @@ This project is developed with Visual Studio 2022 and CMake.
 [SERVICE] Windows Update: Stopped
 [SERVICE] Windows Defender: Running
 [SERVICE] Windows Event Log: Running
+
+[REGISTRY] HKLM Run: Accessible
+[REGISTRY] HKLM Run Item: SecurityHealth = C:\Windows\system32\SecurityHealthSystray.exe
+[REGISTRY] HKCU Run: Accessible
+[REGISTRY] HKCU Run Item: OneDrive = ...
 
 [INFO] Scan completed.
 ```

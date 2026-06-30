@@ -9,6 +9,7 @@ add_executable(WindowsSecurityBaselineScanner
     src/main.cpp
     src/SystemInfoScanner.cpp
     src/ServiceStatusScanner.cpp
+    src/RegistryStartupScanner.cpp
 )
 
 target_include_directories(WindowsSecurityBaselineScanner

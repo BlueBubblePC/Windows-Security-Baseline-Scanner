@@ -4,6 +4,21 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog style, and this project follows semantic versioning.
 
+
+## [0.4.0] - 2026-06-30
+
+### Added
+
+- Added `RegistryStartupScanner` module.
+- Added HKLM startup item inspection.
+- Added HKCU startup item inspection.
+- Added registry value enumeration for startup entries.
+- Added startup item output to console.
+
+### Changed
+
+- Updated application version to `0.4.0`.
+- Updated README feature list and example output.
 ## [0.3.0] - 2026-06-30
 
 ### Added
