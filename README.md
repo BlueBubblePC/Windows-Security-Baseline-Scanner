@@ -17,7 +17,9 @@ The project focuses on checking common Windows security baseline items, generati
 - [x] Windows Defender service status check
 - [x] Windows Event Log service status check
 - [x] Registry startup item inspection
-- [ ] Windows Event Log directory check
+- [x] Windows Event Log directory check
+- [x] Hosts file existence check
+- [x] Temp directory check
 - [ ] Security scan report generation
 - [ ] Real-time console output
 - [ ] HTML report export
@@ -60,6 +62,7 @@ Windows-Security-Baseline-Scanner
 - [x] Add system information scanner
 - [x] Add Windows service status scanner
 - [x] Add registry startup item scanner
+- [x] Add file system baseline scanner
 - [ ] Add event log summary scanner
 - [ ] Add security risk scoring system
 - [ ] Add TXT report export
@@ -118,6 +121,11 @@ This project is developed with Visual Studio 2022 and CMake.
 [REGISTRY] HKLM Run Item: SecurityHealth = C:\Windows\system32\SecurityHealthSystray.exe
 [REGISTRY] HKCU Run: Accessible
 [REGISTRY] HKCU Run Item: OneDrive = ...
+[FILESYSTEM] Windows Directory: Exists (C:\WINDOWS)
+[FILESYSTEM] System Directory: Exists (C:\WINDOWS\system32)
+[FILESYSTEM] Event Log Directory: Exists (C:\WINDOWS\system32\winevt\Logs)
+[FILESYSTEM] Temp Directory: Exists (C:\Users\User\AppData\Local\Temp\)
+[FILESYSTEM] Hosts File: Exists (C:\WINDOWS\system32\drivers\etc\hosts)
 
 [INFO] Scan completed.
 ```
