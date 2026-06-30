@@ -3,8 +3,38 @@
 All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog style, and this project follows semantic versioning.
+## [0.6.0] - 2026-06-30
 
+### Added
 
+- Added `RiskScoringEngine` module.
+- Added weighted security baseline scoring mechanism.
+- Added service-based scoring items.
+- Added file system based scoring items.
+- Added registry accessibility based scoring items.
+- Added security level classification.
+
+### Changed
+
+- Updated application version to `0.6.0`.
+- Updated README feature list and example output.
+
+## [0.5.0] - 2026-06-30
+
+### Added
+
+- Added `FileSystemScanner` module.
+- Added Windows directory existence check.
+- Added system directory existence check.
+- Added Windows Event Log directory existence check.
+- Added temp directory existence check.
+- Added hosts file existence check.
+
+### Changed
+
+- Updated application version to `0.5.0`.
+
+- Updated README feature list and example output.
 ## [0.4.0] - 2026-06-30
 
 ### Added
@@ -19,6 +49,7 @@ The format is based on Keep a Changelog style, and this project follows semantic
 
 - Updated application version to `0.4.0`.
 - Updated README feature list and example output.
+
 ## [0.3.0] - 2026-06-30
 
 ### Added

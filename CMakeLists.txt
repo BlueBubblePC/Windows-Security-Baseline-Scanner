@@ -11,6 +11,7 @@ add_executable(WindowsSecurityBaselineScanner
     src/ServiceStatusScanner.cpp
     src/RegistryStartupScanner.cpp
     src/FileSystemScanner.cpp
+    src/RiskScoringEngine.cpp
 )
 
 target_include_directories(WindowsSecurityBaselineScanner

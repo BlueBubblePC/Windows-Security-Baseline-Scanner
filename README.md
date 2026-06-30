@@ -20,10 +20,9 @@ The project focuses on checking common Windows security baseline items, generati
 - [x] Windows Event Log directory check
 - [x] Hosts file existence check
 - [x] Temp directory check
+- [x] Security risk scoring
 - [ ] Security scan report generation
-- [ ] Real-time console output
 - [ ] HTML report export
-- [ ] Risk scoring
 
 ## Tech Stack
 
@@ -63,8 +62,7 @@ Windows-Security-Baseline-Scanner
 - [x] Add Windows service status scanner
 - [x] Add registry startup item scanner
 - [x] Add file system baseline scanner
-- [ ] Add event log summary scanner
-- [ ] Add security risk scoring system
+- [x] Add security risk scoring system
 - [ ] Add TXT report export
 - [ ] Add HTML report export
 - [ ] Add screenshots and usage documentation
@@ -126,6 +124,17 @@ This project is developed with Visual Studio 2022 and CMake.
 [FILESYSTEM] Event Log Directory: Exists (C:\WINDOWS\system32\winevt\Logs)
 [FILESYSTEM] Temp Directory: Exists (C:\Users\User\AppData\Local\Temp\)
 [FILESYSTEM] Hosts File: Exists (C:\WINDOWS\system32\drivers\etc\hosts)
+[RISK] Security Baseline Evaluation
+[RISK] PASS - Windows Firewall service is running (+20/20)
+[RISK] PASS - Windows Defender service is running (+20/20)
+[RISK] PASS - Windows Event Log service is running (+15/15)
+[RISK] PASS - Windows Update service is available (+10/10)
+[RISK] PASS - Event log directory exists (+10/10)
+[RISK] PASS - Hosts file exists (+5/5)
+[RISK] PASS - HKLM startup registry key is accessible (+10/10)
+[RISK] PASS - HKCU startup registry key is accessible (+10/10)
+[RISK] Overall Score: 100/100
+[RISK] Security Level: Good
 
 [INFO] Scan completed.
 ```
